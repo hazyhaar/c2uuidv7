@@ -1,0 +1,9 @@
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+bin_oracle_uuidv7
+uuidv7_c_oracle
+.DS_Store
