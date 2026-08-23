@@ -6,4 +6,6 @@
 *.exe
 bin_oracle_uuidv7
 uuidv7_c_oracle
+*.txt
+*.out
 .DS_Store
